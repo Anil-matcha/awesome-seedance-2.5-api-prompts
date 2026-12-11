@@ -1,6 +1,7 @@
 # 🎬 Awesome Seedance 2.5 & Seedance 2.5 Flash API — Prompts & Complete Guide
 
 > **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
+> **Seedance 2.6 API:** Seedance 2.6 is available on [MuAPI](https://muapi.ai/seedance-2.6) (45-second takes, up to 70 references; join the waitlist for access). Follow the [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) guide, [seedance-2.6-mcp](https://github.com/Anil-matcha/seedance-2.6-mcp), [seedance-2.6-comfyui](https://github.com/Anil-matcha/seedance-2.6-comfyui) and [n8n-nodes-seedance26](https://github.com/Anil-matcha/n8n-nodes-seedance26). Seedance 2.5 and 2 work today with the same MuAPI key.
 
 > The ultimate resource for Seedance 2.5 and the faster Seedance 2.5 Flash API — ByteDance's next-gen AI video generation models. Covers the complete 72-route API surface, prompt engineering, camera controls, multimodal workflows, and 30+ curated production-ready prompt examples.
 
