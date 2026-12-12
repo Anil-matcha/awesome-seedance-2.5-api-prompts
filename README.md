@@ -1187,6 +1187,7 @@ Yes — pass a clear reference image via `@image1` and repeat the same physical 
 - [Seedance 2.5 Release Notes](https://www.openpr.com/news/4555789/seedance-2-5-released-next-level-multi-shot-ai-video)
 - [Seedance Prompt Guide by invideo.io](https://invideo.io/blog/seedance-2-0-prompt-guide/)
 - [BytePlus ModelArk Docs](https://docs.byteplus.com/en/docs/ModelArk)
+- [Kunavo Seedance API guide](https://kunavo.com/guides/seedance-api) — Seedance 2.5 per-second rates by resolution, clip estimates and task polling.
 
 ---
 
