@@ -1149,6 +1149,21 @@ Style: [Director reference], [lighting keyword], no jump cuts.
 
 > MuAPI provides the simplest path to production — one API key, one base URL, unified billing.
 
+### Check the prompt input schema before generating
+
+The [Giky API reference](https://gikyapi.com/docs/) links a public, machine-readable model catalog. Use the exact `seedance-2-5` model ID and select the operation whose input you plan to send. This read needs curl and jq and does not create a generation task.
+
+```sh
+curl -fsS https://gikyapi.com/api/catalog |
+  jq -e '.models[] | select(.slug=="seedance-2-5") |
+    {model: .slug, textToVideo: .parameters["text-to-video"],
+     imageToVideo: .parameters["image-to-video"]}'
+```
+
+The two schemas expose the required fields, valid resolutions and duration choices. In the catalog checked on 2026-12-06, `text-to-video` required a prompt, resolution and duration. `image-to-video` also required `image_urls`. Use those fields to keep prompt settings separate from reference inputs.
+
+Generation uses prepaid credits and a Bearer API key. The [OpenAPI contract](https://gikyapi.com/openapi.json) describes how to send `POST /v1/tasks` with an `Idempotency-Key`, then poll the task by ID. Published rates are in the [pricing table](https://gikyapi.com/pricing/).
+
 ---
 
 ## FAQ
