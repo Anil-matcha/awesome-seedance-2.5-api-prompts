@@ -1,7 +1,7 @@
 # 🎬 Awesome Seedance 2.5 & Seedance 2.5 Flash API — Prompts & Complete Guide
 
 > **Seedance 3.0 API (Seedance 3 API):** the [Seedance 3.0 API developer guide](https://github.com/Anil-matcha/Seedance-3-API) is the place to follow Seedance 3 access through [MuAPI](https://muapi.ai/seedance-3), which currently lists it as coming soon. Get a MuAPI key at [muapi.ai/access-keys](https://muapi.ai/access-keys). Seedance 3.0 Spicy has not been announced; Seedance 2.5 and 2 work today.
-> **Seedance 2.6 API:** Seedance 2.6 is live on [MuAPI](https://muapi.ai/seedance-2.6) with six endpoints (text, image, first/last frame, reference, edit and extend video), 4–30 second clips at 720p, 1080p and 4K, from $0.38/s at 720p without reference video. Follow the [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) guide, [seedance-2.6-mcp](https://github.com/Anil-matcha/seedance-2.6-mcp), [seedance-2.6-comfyui](https://github.com/Anil-matcha/seedance-2.6-comfyui) and [n8n-nodes-seedance26](https://github.com/Anil-matcha/n8n-nodes-seedance26). Seedance 2.5 and 2 work today with the same MuAPI key.
+> **Seedance 2.6 API:** Seedance 2.6 is live on [MuAPI](https://muapi.ai/seedance-2.6) with six endpoints (text, image, first/last frame, reference, edit and extend video), 4–30 second clips at 720p, 1080p and 4K, from $0.361/s at 720p (standing 5% off). Follow the [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) guide, [seedance-2.6-mcp](https://github.com/Anil-matcha/seedance-2.6-mcp), [seedance-2.6-comfyui](https://github.com/Anil-matcha/seedance-2.6-comfyui) and [n8n-nodes-seedance26](https://github.com/Anil-matcha/n8n-nodes-seedance26). Seedance 2.5 and 2 work today with the same MuAPI key.
 
 > The ultimate resource for Seedance 2.5 and the faster Seedance 2.5 Flash API — ByteDance's next-gen AI video generation models. Covers the complete 72-route API surface, prompt engineering, camera controls, multimodal workflows, and 30+ curated production-ready prompt examples.
 
@@ -11,6 +11,39 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
+
+<!-- seedance-2.6-section -->
+## 🎬 Seedance 2.6 API
+
+Seedance 2.6 is live on [MuAPI](https://muapi.ai/seedance-2.6) with text, image, first/last frame, reference, edit and extend video at 720p, 1080p and 4K, 4-30 second clips and native audio.
+
+Base URL `https://api.muapi.ai/api/v1/<endpoint>`, auth header `x-api-key`, then poll `GET /predictions/{request_id}/result`.
+
+- **Standard:** `seedance-2.6-{text-to-video,image-to-video,first-last-frame,reference-to-video,video-edit,video-extend}`
+- **International route:** same names with the `seedance-2.6-intl-` prefix
+- **Spicy (relaxed moderation):** `seedance-2.6-spicy-*`
+
+```bash
+curl -X POST https://api.muapi.ai/api/v1/seedance-2.6-text-to-video \
+  -H "x-api-key: $MUAPI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"prompt": "A cinematic drone shot over a misty mountain lake at sunrise", "resolution": "1080p", "duration": 8}'
+
+# then poll
+curl https://api.muapi.ai/api/v1/predictions/<request_id>/result -H "x-api-key: $MUAPI_API_KEY"
+```
+
+Price per output second, with a standing 5% off on the standard and international routes:
+
+| Resolution | List | Now |
+|---|---|---|
+| 720p | ~~$0.38~~ | $0.361 |
+| 1080p | ~~$0.95~~ | $0.9025 |
+| 4K | ~~$1.52~~ | $1.444 |
+
+Spicy is list x1.15 ($0.437 / $1.0925 / $1.748 per second) with no discount.
+
+Docs: [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API). Pages: [muapi.ai/seedance-2.6](https://muapi.ai/seedance-2.6) and [muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy).
 
 <!-- seedance-3-seo -->
 ## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
