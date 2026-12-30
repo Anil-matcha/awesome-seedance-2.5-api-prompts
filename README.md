@@ -70,6 +70,7 @@ Docs: [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API). Pages
 
 ## Related Projects
 
+- [Seedance 2.5 API on Hugging Face](https://huggingface.co/Muapi/Seedance-2.5-API) — model card, pricing and OpenAPI file
 - [Seedance-2.5-API](https://github.com/SamurAIGPT/Seedance-2.5-API) — Python wrapper for all Seedance 2.5 route families — text-to-video, image-to-video, references, edit, extend, and character consistency
 - [Seedance-2.5-Spicy-API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) — Python SDK and MCP server for the relaxed-moderation Seedance 2.5 Spicy tier.
 
